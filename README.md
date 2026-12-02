@@ -8,7 +8,7 @@ The Google December 2026 core update is a broad ranking update that Google annou
 3. Make sure one strong page answers each of those needs.
 4. Wait a full week after the rollout ends before you judge the result.
 
-This repository gives you that whole process as a free, open-source **Claude Code SEO skill**, `core-update-prep`. It also works in Codex, Cursor and other agents that read `SKILL.md` files.
+This repository gives you that whole process as a free, open-source **Claude Code SEO skill**, `core-update-prep`. It also works in Codex, Cursor and other agents that read `SKILL.md` files. Overview page: [traqseo.github.io/google-december-2026-core-update](https://traqseo.github.io/google-december-2026-core-update/).
 
 ```sh
 npx skills add traqseo/google-december-2026-core-update
