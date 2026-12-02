@@ -1,6 +1,6 @@
 # December 2026 core update
 
-**Last checked: 2026-12-01.** State then: announced, not started. Re-check the dashboard at the start of every run (SKILL.md step 0) and update this file and the date when anything changes.
+**Last checked: 2026-12-02.** State then: announced, not started. Re-check the dashboard at the start of every run (SKILL.md step 0) and update this file and the date when anything changes.
 
 - Dashboard incident: https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X
 - Dashboard history (all ranking updates): https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
@@ -9,9 +9,9 @@
 
 Posted Tue 24 Nov 2026, 07:02–07:03 PST, about an hour after the November 2026 core update was marked complete (06:03 PT):
 
-> Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions) and improving personalized results for people who have personalization turned on. This core update applies to all locations and languages where Google Search is available ... This update is scheduled to be released in December 2026.
+> Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates applies. This update is scheduled to be released in December 2026.
 
-The middle of that quote was rebuilt from identical quotes in SEJ and SER. Check the punctuation on the live page before quoting it to a client.
+Copied word for word from the live dashboard on 2026-12-02.
 
 - It is the first 2026 core update with a stated focus. The March, May and November updates gave only a rollout window.
 - It is the first core update Google announced in advance.

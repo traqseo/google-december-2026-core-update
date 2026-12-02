@@ -82,13 +82,22 @@ def run_labs(args, seed):
     return seed, task, ((task.get('result') or [{}])[0] or {}).get('items') or []
 
 
+def real_url(item):
+    """Google now wraps result links in google.com/goto redirects; fall back to the breadcrumb's address."""
+    url = item.get('url') or ''
+    if '/goto?' in url or (item.get('domain') or '').endswith('google.com'):
+        crumb = (item.get('breadcrumb') or '').replace(' › ', '/').replace('...', '').replace('…', '').strip().rstrip('/')
+        return crumb or item.get('website_name') or url
+    return url
+
+
 def serp_rows(question, result):
     """People Also Ask, related searches and AI Overview references from one organic result."""
     rows, top10 = [], []
     for item in (result or {}).get('items') or []:
         kind = item.get('type')
         if kind == 'organic' and len(top10) < 10:
-            top10.append(item.get('url'))
+            top10.append(real_url(item))
         elif kind == 'people_also_ask':
             for el in item.get('items') or []:
                 if el.get('title'):
@@ -99,7 +108,7 @@ def serp_rows(question, result):
                 if text:
                     rows.append((text, kind, 'seen', question, '', ''))
         elif kind == 'ai_overview':
-            refs = [r.get('url') for r in item.get('references') or [] if r.get('url')]
+            refs = [real_url(r) for r in item.get('references') or [] if r.get('url') or r.get('domain')]
             rows.append((question, 'ai_overview', 'seen', question, '', 'cites: ' + ' '.join(refs[:10])))
     return rows, top10
 
