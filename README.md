@@ -70,9 +70,9 @@ Paste these into Performance › Search results › Query › Custom (regex). Th
 | Queries of 5+ words | `^(\S+\s+){4,}\S+$` |
 | Queries of 7+ words | `^(\S+\s+){6,}\S+$` |
 | Queries of 10+ words (AI Mode style) | `^(\S+\s+){9,}\S+$` |
-| Questions | `(?i)^(who|what|why|how|when|where|which|can|does|do|is|are|should)\b` |
-| Long questions | `(?i)^(who|what|why|how|when|where|which|can|does|do|is|are|should)\b(\s+\S+){5,}$` |
-| Comparisons and decisions | `(?i)\b(vs|versus|or|better|best|worth|compare|alternatives?|instead of)\b` |
+| Questions | `(?i)^(who\|what\|why\|how\|when\|where\|which\|can\|does\|do\|is\|are\|should)\b` |
+| Long questions | `(?i)^(who\|what\|why\|how\|when\|where\|which\|can\|does\|do\|is\|are\|should)\b(\s+\S+){5,}$` |
+| Comparisons and decisions | `(?i)\b(vs\|versus\|or\|better\|best\|worth\|compare\|alternatives?\|instead of)\b` |
 | Bot noise to exclude ("Doesn't match") | `^\d+:` |
 
 ## What should I check in my data after the core update?
